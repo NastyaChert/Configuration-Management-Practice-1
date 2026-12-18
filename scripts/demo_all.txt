@@ -1,0 +1,23 @@
+﻿# Демонстрационный стартовый скрипт (Вариант 2)
+echo === Проверка переменных окружения ===
+echo Текущий пользователь: \$USERNAME
+
+# Проверка навигации и вывода файлов
+ls
+ls -l
+cd level1
+ls -l
+cd level2/level3
+ls
+cat secret.txt
+
+# Возврат в корень и проверка chmod
+cd /
+chmod 755 root.log
+ls -l
+chmod 999 root.log
+cd nonexistent_dir
+unknown_command arg1 arg2
+
+# Завершение работы
+exit
